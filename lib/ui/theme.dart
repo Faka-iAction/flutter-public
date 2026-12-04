@@ -57,7 +57,7 @@ class FakaColors extends ThemeExtension<FakaColors> {
     muted: Color(0xFF5A646E),
     line: Color(0xFFE3E8ED),
     card: Color(0xFFF3F6F9),
-    tint: Color(0xFFF9FDC0),
+    tint: Color(0xFFE6F802),
     ground: Color(0xFFEDF0F3),
     errBg: Color(0xFFFBEAE8),
     ok: Color(0xFF1B6B3A),

@@ -37,7 +37,7 @@ class IntroLayer extends StatefulWidget {
 
   static const lime = Color(0xFFE6F802);
   static const ink = Color(0xFF14171A);
-  static const limeTint = Color(0xFFF9FDC0);
+  static const limeTint = Color(0xFFE6F802);
   static const muted = Color(0xFF5A646E);
   static const line = Color(0xFFE3E8ED);
   static const dot = Color(0xFFD5DAA0);

@@ -23,7 +23,7 @@ class LearnScreen extends StatefulWidget {
       'If a creator sets a deadline and does not fulfil your request in time, it expires. Follow creators to find them again fast.';
 
   static const creator = [
-    ('Become a creator', 'From your Profile choose Become a creator. Pick a handle, a name, your kind of creator and your country.'),
+    ('Join as a creator', 'From your Profile choose Join as a creator. Pick a handle, a name, your kind of creator and your country.'),
     (
       'Create a Creator Action',
       'Choose a Request, Vote or Shout-out. Add a title and choices or a playlist, set when it opens and closes, and decide if guests can take part. It saves as a draft.'
